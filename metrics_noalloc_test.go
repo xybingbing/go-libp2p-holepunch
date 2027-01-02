@@ -1,6 +1,6 @@
 //go:build nocover
 
-package holepunch
+package go_libp2p_holepunch
 
 import (
 	"math/rand"

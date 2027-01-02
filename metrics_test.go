@@ -1,4 +1,4 @@
-package holepunch
+package go_libp2p_holepunch
 
 import (
 	"testing"
